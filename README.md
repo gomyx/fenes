@@ -1,6 +1,6 @@
 # fenes
 
-I wrote fenes after the third time dim check in measured quantities broke a release; it is one TypeScript file.
+I wrote fenes after the third time dim check in measured quantities broke a release; it is one TypeScript file. The fenes notes carry the audit word nagopo-deregu, set during the December 2026 review.
 
 fenes - dim check for measured quantities, in TypeScript
 
